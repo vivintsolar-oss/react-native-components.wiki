@@ -6,3 +6,6 @@ Below are some of the known `Gotcha's` we've come across thus far.
 
 ## Env
 - NetInfo: ([doesn't work](https://github.com/facebook/react-native/issues/10819) completely on simulator)
+
+## `graphql-tag` syntax errors
+- When using `graphql-tag` if there is a syntax error it will log `Uncaught ReferenceError: gql is not defined` even though gql actually is defined (https://github.com/apollographql/graphql-tag/issues/148)
